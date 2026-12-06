@@ -1,0 +1,48 @@
+{
+  "format": "lane-session",
+  "version": 1,
+  "session": {
+    "id": "lane-cloud-qa-2026-12-06",
+    "date": "2026-12-06",
+    "title": "TEST - Lane Cloud acceptatie (fictief)"
+  },
+  "players": [
+    {
+      "id": "qa-only",
+      "name": "TEST Cloudspeler"
+    }
+  ],
+  "games": [
+    {
+      "id": "qa-game-1",
+      "playerId": "qa-only",
+      "frames": [
+        "X",
+        "7/",
+        "9-",
+        "7-",
+        "X",
+        "9/",
+        "8-",
+        "9-",
+        "7/",
+        "X81"
+      ],
+      "total": 149,
+      "cumulative": [
+        20,
+        39,
+        48,
+        55,
+        75,
+        93,
+        101,
+        110,
+        130,
+        149
+      ],
+      "status": "complete",
+      "orderKnown": false
+    }
+  ]
+}
