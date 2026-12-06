@@ -1,0 +1,3957 @@
+{
+  "format": "lane-dataset",
+  "version": 1,
+  "datasetId": "f48149c2-eebd-4d1f-892c-2eb3c866359a",
+  "dataVersion": 2,
+  "players": [
+    {
+      "id": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "name": "Romano"
+    },
+    {
+      "id": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "name": "Silvan"
+    },
+    {
+      "id": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "name": "Can"
+    },
+    {
+      "id": "445fe09a-4335-4d50-a2b7-5708496865ca",
+      "name": "Deniz"
+    },
+    {
+      "id": "99e94cb8-57e8-4d89-9bba-b5f4fb30828b",
+      "name": "Manuel"
+    },
+    {
+      "id": "lane-player-casper-20261127",
+      "name": "Casper"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "date": "2026-11-14",
+      "title": "Bowlingavond · 14 november 2026"
+    },
+    {
+      "id": "32249b80-4b92-41bd-a6e3-4a05b9ee89ec",
+      "date": "2026-11-19",
+      "title": "Bowlingavond · 19 november 2026"
+    },
+    {
+      "id": "87428261-0bd7-4cfc-9c30-086eb8957c94",
+      "date": "2026-11-20",
+      "title": "Bowlingavond · 20 november 2026"
+    },
+    {
+      "id": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "date": "2026-11-21",
+      "title": "Bowlingsessie · 21 november 2026"
+    },
+    {
+      "id": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "date": "2026-11-22",
+      "title": "Bowlingavond · 22 november 2026"
+    },
+    {
+      "id": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "date": "2026-11-25",
+      "title": "Bowlingavond · 25 november 2026"
+    },
+    {
+      "id": "lane-session-2026-11-27",
+      "date": "2026-11-27",
+      "title": "Bowlingavond · 2026-11-27"
+    },
+    {
+      "id": "lane-session-2026-11-29",
+      "date": "2026-11-29",
+      "title": "Bowlingavond · 2026-11-29"
+    },
+    {
+      "id": "lane-session-2026-12-02",
+      "date": "2026-12-02",
+      "title": "Bowlingavond · 2026-12-02"
+    }
+  ],
+  "games": [
+    {
+      "id": "b69547f5-42db-4547-bf86-47f5c28b5197",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "34",
+        "7−",
+        "6−",
+        "9−",
+        "7/",
+        "−7",
+        "63",
+        "4−",
+        "5/",
+        "8/7"
+      ],
+      "total": 94,
+      "cumulative": [
+        7,
+        14,
+        20,
+        29,
+        39,
+        46,
+        55,
+        59,
+        77,
+        94
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "db1255785b4ef1ae-romano"
+        }
+      ]
+    },
+    {
+      "id": "fb6e88a7-90c6-440b-ad2f-68911bad6702",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "X",
+        "8/",
+        "72",
+        "5−",
+        "−3",
+        "14",
+        "16",
+        "1−",
+        "X",
+        "7−"
+      ],
+      "total": 91,
+      "cumulative": [
+        20,
+        37,
+        46,
+        51,
+        54,
+        59,
+        66,
+        67,
+        84,
+        91
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "23c25cca59a9759d-romano"
+        }
+      ]
+    },
+    {
+      "id": "d0a60d3d-3cca-4177-a3e9-16a010cdca15",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "43",
+        "9/",
+        "36",
+        "9/",
+        "7/",
+        "9/",
+        "72",
+        "7−",
+        "X",
+        "7/1"
+      ],
+      "total": 129,
+      "cumulative": [
+        7,
+        20,
+        29,
+        46,
+        65,
+        82,
+        91,
+        98,
+        118,
+        129
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "29e3cb3925fd37fc-romano"
+        }
+      ]
+    },
+    {
+      "id": "d4ce690e-024a-406f-9afa-67e7708c71dc",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "−6",
+        "−9",
+        "34",
+        "7−",
+        "35",
+        "−7",
+        "3/",
+        "8/",
+        "16",
+        "34"
+      ],
+      "total": 87,
+      "cumulative": [
+        6,
+        15,
+        22,
+        29,
+        37,
+        44,
+        62,
+        73,
+        80,
+        87
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "98bc5ddcbc854a95-romano"
+        }
+      ]
+    },
+    {
+      "id": "d97a6c9a-44d3-4bb3-8931-adbbf4ebd08a",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "8−",
+        "17",
+        "7−",
+        "6/",
+        "8−",
+        "7/",
+        "72",
+        "62",
+        "61",
+        "7−"
+      ],
+      "total": 97,
+      "cumulative": [
+        8,
+        16,
+        23,
+        41,
+        49,
+        66,
+        75,
+        83,
+        90,
+        97
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "db1255785b4ef1ae-silvan"
+        }
+      ]
+    },
+    {
+      "id": "e65b3c4b-a078-4ffa-847b-3a6fb53a9d8d",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "−1",
+        "X",
+        "5−",
+        "9−",
+        "X",
+        "53",
+        "9/",
+        "18",
+        "8−",
+        "7−"
+      ],
+      "total": 91,
+      "cumulative": [
+        1,
+        16,
+        21,
+        30,
+        48,
+        56,
+        67,
+        76,
+        84,
+        91
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "23c25cca59a9759d-silvan"
+        }
+      ]
+    },
+    {
+      "id": "c23e4fff-b6fd-4ef2-89af-d1c9cfb84df5",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "8−",
+        "−−",
+        "72",
+        "54",
+        "62",
+        "8/",
+        "8−",
+        "9−",
+        "8/",
+        "9/8"
+      ],
+      "total": 106,
+      "cumulative": [
+        8,
+        8,
+        17,
+        26,
+        34,
+        52,
+        60,
+        69,
+        88,
+        106
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "29e3cb3925fd37fc-silvan"
+        }
+      ]
+    },
+    {
+      "id": "49c9fedc-500f-479c-bcf8-bee9f702d0b4",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "6−",
+        "18",
+        "X",
+        "71",
+        "32",
+        "5/",
+        "81",
+        "9−",
+        "53",
+        "X7−"
+      ],
+      "total": 107,
+      "cumulative": [
+        6,
+        15,
+        33,
+        41,
+        46,
+        64,
+        73,
+        82,
+        90,
+        107
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "98bc5ddcbc854a95-silvan"
+        }
+      ]
+    },
+    {
+      "id": "69fcbd87-8297-47de-b855-73d1ab9ce2ab",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "18",
+        "9−",
+        "8−",
+        "3/",
+        "−8",
+        "1−",
+        "5/",
+        "7−",
+        "24",
+        "62"
+      ],
+      "total": 83,
+      "cumulative": [
+        9,
+        18,
+        26,
+        36,
+        44,
+        45,
+        62,
+        69,
+        75,
+        83
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "db1255785b4ef1ae-can"
+        }
+      ]
+    },
+    {
+      "id": "094222e4-cedb-434e-9382-d1d58d427021",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "9/",
+        "6/",
+        "13",
+        "−4",
+        "−7",
+        "72",
+        "33",
+        "9/",
+        "X",
+        "−9"
+      ],
+      "total": 105,
+      "cumulative": [
+        16,
+        27,
+        31,
+        35,
+        42,
+        51,
+        57,
+        77,
+        96,
+        105
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "23c25cca59a9759d-can"
+        }
+      ]
+    },
+    {
+      "id": "f6cc5984-8849-4ae6-b8e6-f4be5a71ea09",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "7/",
+        "44",
+        "8−",
+        "8−",
+        "3−",
+        "7−",
+        "9−",
+        "8−",
+        "31",
+        "−−"
+      ],
+      "total": 69,
+      "cumulative": [
+        14,
+        22,
+        30,
+        38,
+        41,
+        48,
+        57,
+        65,
+        69,
+        69
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "29e3cb3925fd37fc-can"
+        }
+      ]
+    },
+    {
+      "id": "58b5b9fd-45a6-4a58-94a5-a55721f331ad",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "33",
+        "54",
+        "33",
+        "8−",
+        "9−",
+        "7−",
+        "X",
+        "7/",
+        "−7",
+        "−8"
+      ],
+      "total": 90,
+      "cumulative": [
+        6,
+        15,
+        21,
+        29,
+        38,
+        45,
+        65,
+        75,
+        82,
+        90
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "98bc5ddcbc854a95-can"
+        }
+      ]
+    },
+    {
+      "id": "6e6f14eb-0cde-4e50-83d0-1dea347110a8",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "445fe09a-4335-4d50-a2b7-5708496865ca",
+      "frames": [
+        "8−",
+        "62",
+        "5−",
+        "8−",
+        "8/",
+        "71",
+        "36",
+        "8−",
+        "7−",
+        "8/1"
+      ],
+      "total": 89,
+      "cumulative": [
+        8,
+        16,
+        21,
+        29,
+        46,
+        54,
+        63,
+        71,
+        78,
+        89
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "db1255785b4ef1ae-deniz"
+        }
+      ]
+    },
+    {
+      "id": "0e260aeb-f83a-4cfa-8428-9c17fd9028d7",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "445fe09a-4335-4d50-a2b7-5708496865ca",
+      "frames": [
+        "−/",
+        "X",
+        "71",
+        "8/",
+        "71",
+        "9/",
+        "33",
+        "6−",
+        "7−",
+        "7−"
+      ],
+      "total": 110,
+      "cumulative": [
+        20,
+        38,
+        46,
+        63,
+        71,
+        84,
+        90,
+        96,
+        103,
+        110
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "23c25cca59a9759d-deniz"
+        }
+      ]
+    },
+    {
+      "id": "3a5a23c9-80dc-4a1f-9f1d-2e1b715168f0",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "445fe09a-4335-4d50-a2b7-5708496865ca",
+      "frames": [
+        "9−",
+        "−6",
+        "62",
+        "81",
+        "−8",
+        "9/",
+        "4−",
+        "X",
+        "1−",
+        "71"
+      ],
+      "total": 78,
+      "cumulative": [
+        9,
+        15,
+        23,
+        32,
+        40,
+        54,
+        58,
+        69,
+        70,
+        78
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "29e3cb3925fd37fc-deniz"
+        }
+      ]
+    },
+    {
+      "id": "437f8423-435b-482e-b073-c0d95d133aa6",
+      "sessionId": "d9de323e-0502-48d9-ad27-ce93b40dd0b4",
+      "playerId": "445fe09a-4335-4d50-a2b7-5708496865ca",
+      "frames": [
+        "3−",
+        "71",
+        "X",
+        "8−",
+        "54",
+        "X",
+        "5/",
+        "23",
+        "7−",
+        "−6"
+      ],
+      "total": 96,
+      "cumulative": [
+        3,
+        11,
+        29,
+        37,
+        46,
+        66,
+        78,
+        83,
+        90,
+        96
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-14",
+          "gameId": "98bc5ddcbc854a95-deniz"
+        }
+      ]
+    },
+    {
+      "id": "ae4df632-be30-4401-90cb-e5fe8c0e698c",
+      "sessionId": "32249b80-4b92-41bd-a6e3-4a05b9ee89ec",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "72",
+        "42",
+        "35",
+        "62",
+        "8/",
+        "9/",
+        "7/",
+        "8/",
+        "6/",
+        "7/X"
+      ],
+      "total": 138,
+      "cumulative": [
+        9,
+        15,
+        23,
+        31,
+        50,
+        67,
+        85,
+        101,
+        118,
+        138
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-19",
+          "gameId": "e8a1536a0440d9f1-silvan"
+        }
+      ]
+    },
+    {
+      "id": "d7d77f51-c2f7-483a-88db-553cdb835909",
+      "sessionId": "32249b80-4b92-41bd-a6e3-4a05b9ee89ec",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "53",
+        "6/",
+        "8/",
+        "17",
+        "72",
+        "36",
+        "X",
+        "62",
+        "9−",
+        "9−"
+      ],
+      "total": 107,
+      "cumulative": [
+        8,
+        26,
+        37,
+        45,
+        54,
+        63,
+        81,
+        89,
+        98,
+        107
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-19",
+          "gameId": "6c156a1c91b5dcf7-silvan"
+        }
+      ]
+    },
+    {
+      "id": "78c524b4-9653-4419-925a-5f4a641eca3a",
+      "sessionId": "32249b80-4b92-41bd-a6e3-4a05b9ee89ec",
+      "playerId": "99e94cb8-57e8-4d89-9bba-b5f4fb30828b",
+      "frames": [
+        "34",
+        "9/",
+        "9−",
+        "6/",
+        "X",
+        "9−",
+        "34",
+        "X",
+        "X",
+        "51"
+      ],
+      "total": 137,
+      "cumulative": [
+        7,
+        26,
+        35,
+        55,
+        74,
+        83,
+        90,
+        115,
+        131,
+        137
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-19",
+          "gameId": "e8a1536a0440d9f1-manuel"
+        }
+      ]
+    },
+    {
+      "id": "9a7f4b60-8c55-455a-9110-581e6de35872",
+      "sessionId": "32249b80-4b92-41bd-a6e3-4a05b9ee89ec",
+      "playerId": "99e94cb8-57e8-4d89-9bba-b5f4fb30828b",
+      "frames": [
+        "7−",
+        "3−",
+        "53",
+        "X",
+        "71",
+        "−7",
+        "9/",
+        "−7",
+        "72",
+        "54"
+      ],
+      "total": 86,
+      "cumulative": [
+        7,
+        10,
+        18,
+        36,
+        44,
+        51,
+        61,
+        68,
+        77,
+        86
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-19",
+          "gameId": "6c156a1c91b5dcf7-manuel"
+        }
+      ]
+    },
+    {
+      "id": "8f047ba6-4d63-476a-96e3-17fd4af3dc13",
+      "sessionId": "32249b80-4b92-41bd-a6e3-4a05b9ee89ec",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "31",
+        "9−",
+        "71",
+        "72",
+        "7−",
+        "34",
+        "X",
+        "X",
+        "9−",
+        "9−"
+      ],
+      "total": 110,
+      "cumulative": [
+        4,
+        13,
+        21,
+        30,
+        37,
+        44,
+        73,
+        92,
+        101,
+        110
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-19",
+          "gameId": "e8a1536a0440d9f1-romano"
+        }
+      ]
+    },
+    {
+      "id": "9cb4f932-2f0a-4a6b-a14c-04fc891516fe",
+      "sessionId": "32249b80-4b92-41bd-a6e3-4a05b9ee89ec",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "3−",
+        "63",
+        "72",
+        "36",
+        "16",
+        "5−",
+        "9−",
+        "5−",
+        "16",
+        "9/7"
+      ],
+      "total": 80,
+      "cumulative": [
+        3,
+        12,
+        21,
+        30,
+        37,
+        42,
+        51,
+        56,
+        63,
+        80
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-19",
+          "gameId": "6c156a1c91b5dcf7-romano"
+        }
+      ]
+    },
+    {
+      "id": "cbe4cdec-98c1-4b46-a435-a123a591faa7",
+      "sessionId": "87428261-0bd7-4cfc-9c30-086eb8957c94",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "5/",
+        "34",
+        "8−",
+        "9−",
+        "6−",
+        "52",
+        "6−",
+        "51",
+        "9−",
+        "71"
+      ],
+      "total": 79,
+      "cumulative": [
+        13,
+        20,
+        28,
+        37,
+        43,
+        50,
+        56,
+        62,
+        71,
+        79
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-20",
+          "gameId": "2026-11-20-79-144-110-silvan"
+        }
+      ]
+    },
+    {
+      "id": "1ba9dc03-8aef-4749-8d7d-d917de849163",
+      "sessionId": "87428261-0bd7-4cfc-9c30-086eb8957c94",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "9−",
+        "5/",
+        "16",
+        "−7",
+        "8−",
+        "35",
+        "9−",
+        "54",
+        "X",
+        "3/9"
+      ],
+      "total": 107,
+      "cumulative": [
+        9,
+        20,
+        27,
+        34,
+        42,
+        50,
+        59,
+        68,
+        88,
+        107
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-20",
+          "gameId": "2026-11-20-107-108-82-silvan"
+        }
+      ]
+    },
+    {
+      "id": "f766e68f-7a69-479f-b79a-558c4a609070",
+      "sessionId": "87428261-0bd7-4cfc-9c30-086eb8957c94",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "X",
+        "−9",
+        "X",
+        "9/",
+        "7−",
+        "9−",
+        "3−",
+        "9/",
+        "X",
+        "8/X"
+      ],
+      "total": 144,
+      "cumulative": [
+        19,
+        28,
+        48,
+        65,
+        72,
+        81,
+        84,
+        104,
+        124,
+        144
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-20",
+          "gameId": "2026-11-20-79-144-110-romano"
+        }
+      ]
+    },
+    {
+      "id": "377c1358-5931-479b-bed0-8b6cdacc2728",
+      "sessionId": "87428261-0bd7-4cfc-9c30-086eb8957c94",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "36",
+        "62",
+        "9/",
+        "7/",
+        "9/",
+        "7−",
+        "18",
+        "8−",
+        "5−",
+        "72"
+      ],
+      "total": 108,
+      "cumulative": [
+        9,
+        17,
+        34,
+        53,
+        70,
+        77,
+        86,
+        94,
+        99,
+        108
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-20",
+          "gameId": "2026-11-20-107-108-82-romano"
+        }
+      ]
+    },
+    {
+      "id": "ba09060c-57f1-4874-ae4d-2bdd88844586",
+      "sessionId": "87428261-0bd7-4cfc-9c30-086eb8957c94",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "81",
+        "8/",
+        "81",
+        "9−",
+        "54",
+        "8/",
+        "7−",
+        "9/",
+        "−9",
+        "9/3"
+      ],
+      "total": 110,
+      "cumulative": [
+        9,
+        27,
+        36,
+        45,
+        54,
+        71,
+        78,
+        88,
+        97,
+        110
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-20",
+          "gameId": "2026-11-20-79-144-110-can"
+        }
+      ]
+    },
+    {
+      "id": "0771c8cd-7eaf-462e-80fa-b1a410bce148",
+      "sessionId": "87428261-0bd7-4cfc-9c30-086eb8957c94",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "−3",
+        "7−",
+        "52",
+        "X",
+        "1−",
+        "15",
+        "72",
+        "72",
+        "9−",
+        "X7/"
+      ],
+      "total": 82,
+      "cumulative": [
+        3,
+        10,
+        17,
+        28,
+        29,
+        35,
+        44,
+        53,
+        62,
+        82
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-20",
+          "gameId": "2026-11-20-107-108-82-can"
+        }
+      ]
+    },
+    {
+      "id": "8db5bc07-6814-43ad-ba9b-88dc21d79d55",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "9−",
+        "62",
+        "1/",
+        "7/",
+        "X",
+        "62",
+        "9/",
+        "8/",
+        "45",
+        "44"
+      ],
+      "total": 129,
+      "cumulative": [
+        9,
+        17,
+        34,
+        54,
+        72,
+        80,
+        98,
+        112,
+        121,
+        129
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-156-129-silvan"
+        }
+      ]
+    },
+    {
+      "id": "65b320ac-ff43-42b4-a122-1667f0f5edcf",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "7/",
+        "9−",
+        "9−",
+        "35",
+        "62",
+        "−7",
+        "7−",
+        "9−",
+        "71",
+        "5/8"
+      ],
+      "total": 102,
+      "cumulative": [
+        19,
+        28,
+        37,
+        45,
+        53,
+        60,
+        67,
+        76,
+        84,
+        102
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-109-102-silvan"
+        }
+      ]
+    },
+    {
+      "id": "419ed9c3-716a-40c0-a32a-b0c141c57dee",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "7−",
+        "4/",
+        "53",
+        "34",
+        "63",
+        "9/",
+        "7/",
+        "6−",
+        "9/",
+        "9/5"
+      ],
+      "total": 119,
+      "cumulative": [
+        7,
+        22,
+        30,
+        37,
+        46,
+        63,
+        79,
+        85,
+        104,
+        119
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-135-119-silvan"
+        }
+      ]
+    },
+    {
+      "id": "c9b8473c-1a38-4f39-b520-29da5c233e17",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "X",
+        "−6",
+        "72",
+        "9−",
+        "7/",
+        "81",
+        "6−",
+        "8−",
+        "9−",
+        "15"
+      ],
+      "total": 96,
+      "cumulative": [
+        16,
+        22,
+        31,
+        40,
+        58,
+        67,
+        73,
+        81,
+        90,
+        96
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-99-96-silvan"
+        }
+      ]
+    },
+    {
+      "id": "8805e68c-e925-4044-bf4f-32345a3db6cc",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "3−",
+        "71",
+        "X",
+        "9−",
+        "6/",
+        "71",
+        "54",
+        "−3",
+        "9/",
+        "8/3"
+      ],
+      "total": 107,
+      "cumulative": [
+        3,
+        11,
+        30,
+        39,
+        56,
+        64,
+        73,
+        76,
+        94,
+        107
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-147-107-silvan"
+        }
+      ]
+    },
+    {
+      "id": "7eba084a-815d-4698-9c16-5e6d1d23adf6",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "X",
+        "X",
+        "71",
+        "9−",
+        "44",
+        "72",
+        "7/",
+        "8−",
+        "72",
+        "72"
+      ],
+      "total": 123,
+      "cumulative": [
+        27,
+        45,
+        53,
+        62,
+        70,
+        79,
+        97,
+        105,
+        114,
+        123
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-105-123-silvan"
+        }
+      ]
+    },
+    {
+      "id": "0232bc18-7556-4c58-8903-cb8d78b88bbf",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "9−",
+        "8−",
+        "62",
+        "17",
+        "36",
+        "3/",
+        "16",
+        "54",
+        "72",
+        "81"
+      ],
+      "total": 87,
+      "cumulative": [
+        9,
+        17,
+        25,
+        33,
+        42,
+        53,
+        60,
+        69,
+        78,
+        87
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-99-87-silvan"
+        }
+      ]
+    },
+    {
+      "id": "26c98edd-8871-410f-b9fc-137451ecad2b",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "3/",
+        "9/",
+        "X",
+        "X",
+        "8−",
+        "9−",
+        "54",
+        "16",
+        "9/",
+        "X53"
+      ],
+      "total": 156,
+      "cumulative": [
+        19,
+        39,
+        67,
+        85,
+        93,
+        102,
+        111,
+        118,
+        138,
+        156
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-156-129-romano"
+        }
+      ]
+    },
+    {
+      "id": "549dd022-fa8d-4667-ad7e-45efa9b1b6ea",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "X",
+        "9−",
+        "X",
+        "7−",
+        "72",
+        "8−",
+        "7−",
+        "−8",
+        "9/",
+        "63"
+      ],
+      "total": 109,
+      "cumulative": [
+        19,
+        28,
+        45,
+        52,
+        61,
+        69,
+        76,
+        84,
+        100,
+        109
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-109-102-romano"
+        }
+      ]
+    },
+    {
+      "id": "49eb947d-604f-401f-837e-bde7cae19bca",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "72",
+        "9−",
+        "9/",
+        "9/",
+        "X",
+        "5/",
+        "53",
+        "9−",
+        "8−",
+        "9/8"
+      ],
+      "total": 135,
+      "cumulative": [
+        9,
+        18,
+        37,
+        57,
+        77,
+        92,
+        100,
+        109,
+        117,
+        135
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-135-119-romano"
+        }
+      ]
+    },
+    {
+      "id": "c3941c28-7bf2-4401-b8db-fb41780c6592",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "9−",
+        "7/",
+        "36",
+        "9/",
+        "9−",
+        "7−",
+        "8−",
+        "7−",
+        "36",
+        "18"
+      ],
+      "total": 99,
+      "cumulative": [
+        9,
+        22,
+        31,
+        50,
+        59,
+        66,
+        74,
+        81,
+        90,
+        99
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-99-96-romano"
+        }
+      ]
+    },
+    {
+      "id": "c19bea35-6915-4ba5-919f-049f7e696d73",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "X",
+        "X",
+        "8/",
+        "9−",
+        "16",
+        "9−",
+        "17",
+        "9/",
+        "9/",
+        "9−"
+      ],
+      "total": 147,
+      "cumulative": [
+        28,
+        48,
+        67,
+        76,
+        83,
+        92,
+        100,
+        119,
+        138,
+        147
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-147-107-romano"
+        }
+      ]
+    },
+    {
+      "id": "99bab6cb-d410-4b86-a33d-f82ef716b97c",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "X",
+        "15",
+        "7/",
+        "8−",
+        "9−",
+        "62",
+        "7−",
+        "72",
+        "5/",
+        "54"
+      ],
+      "total": 105,
+      "cumulative": [
+        16,
+        22,
+        40,
+        48,
+        57,
+        65,
+        72,
+        81,
+        96,
+        105
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-105-123-romano"
+        }
+      ]
+    },
+    {
+      "id": "68b242bf-87f0-4de0-9433-4a52c60cd083",
+      "sessionId": "7e6dcaf1-9015-4bfd-aad2-24526e9585e3",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "44",
+        "31",
+        "81",
+        "7−",
+        "8−",
+        "9−",
+        "1/",
+        "9/",
+        "6/",
+        "33"
+      ],
+      "total": 99,
+      "cumulative": [
+        8,
+        12,
+        21,
+        28,
+        36,
+        45,
+        64,
+        80,
+        93,
+        99
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-21",
+          "gameId": "2026-11-21-99-87-romano"
+        }
+      ]
+    },
+    {
+      "id": "ad16f3d0-a0a1-4d3e-a980-b877375f934b",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "9/",
+        "−7",
+        "9−",
+        "9−",
+        "8−",
+        "72",
+        "6/",
+        "81",
+        "3/",
+        "9/X"
+      ],
+      "total": 118,
+      "cumulative": [
+        10,
+        17,
+        26,
+        35,
+        43,
+        52,
+        70,
+        79,
+        98,
+        118
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-182-118-silvan"
+        }
+      ]
+    },
+    {
+      "id": "c771952e-9a0d-43b6-8dd3-8a318642a0f8",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "72",
+        "7/",
+        "9/",
+        "7−",
+        "6−",
+        "8−",
+        "8−",
+        "72",
+        "8−",
+        "6/X"
+      ],
+      "total": 111,
+      "cumulative": [
+        9,
+        28,
+        45,
+        52,
+        58,
+        66,
+        74,
+        83,
+        91,
+        111
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-126-111-silvan"
+        }
+      ]
+    },
+    {
+      "id": "060ed6fd-a404-44fa-8878-f5d61929a2be",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "62",
+        "8/",
+        "7−",
+        "9/",
+        "63",
+        "−/",
+        "X",
+        "8−",
+        "9/",
+        "72"
+      ],
+      "total": 129,
+      "cumulative": [
+        8,
+        25,
+        32,
+        48,
+        57,
+        77,
+        95,
+        103,
+        120,
+        129
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-138-129-silvan"
+        }
+      ]
+    },
+    {
+      "id": "11dff481-dd9a-4b1b-81cf-0dbbc0e81180",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "8/",
+        "3−",
+        "9/",
+        "71",
+        "9−",
+        "−9",
+        "8/",
+        "62",
+        "36",
+        "9−"
+      ],
+      "total": 101,
+      "cumulative": [
+        13,
+        16,
+        33,
+        41,
+        50,
+        59,
+        75,
+        83,
+        92,
+        101
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-122-101-silvan"
+        }
+      ]
+    },
+    {
+      "id": "a46c9470-dc74-4a25-8478-cf832bb5e79b",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "9−",
+        "7/",
+        "7−",
+        "8/",
+        "X",
+        "4/",
+        "8/",
+        "72",
+        "52",
+        "7−"
+      ],
+      "total": 131,
+      "cumulative": [
+        9,
+        26,
+        33,
+        53,
+        73,
+        91,
+        108,
+        117,
+        124,
+        131
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-169-131-silvan"
+        }
+      ]
+    },
+    {
+      "id": "7898327c-e50b-4afb-9323-12651c20b851",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "X",
+        "8/",
+        "81",
+        "63",
+        "−9",
+        "43",
+        "9−",
+        "X",
+        "X",
+        "7/9"
+      ],
+      "total": 147,
+      "cumulative": [
+        20,
+        38,
+        47,
+        56,
+        65,
+        72,
+        81,
+        108,
+        128,
+        147
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-135-147-silvan"
+        }
+      ]
+    },
+    {
+      "id": "59915009-927a-453a-83ed-5eca27856604",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "6/",
+        "8−",
+        "6/",
+        "33",
+        "X",
+        "X",
+        "X",
+        "X",
+        "9/",
+        "9−"
+      ],
+      "total": 182,
+      "cumulative": [
+        18,
+        26,
+        39,
+        45,
+        75,
+        105,
+        134,
+        154,
+        173,
+        182
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-182-118-romano"
+        }
+      ]
+    },
+    {
+      "id": "c3bfa751-c6ad-40da-a0a2-39cad13ee935",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "−9",
+        "6−",
+        "8−",
+        "9−",
+        "X",
+        "9−",
+        "X",
+        "X",
+        "−9",
+        "X53"
+      ],
+      "total": 126,
+      "cumulative": [
+        9,
+        15,
+        23,
+        32,
+        51,
+        60,
+        80,
+        99,
+        108,
+        126
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-126-111-romano"
+        }
+      ]
+    },
+    {
+      "id": "57853e59-8991-4138-9b5f-96deec0529a2",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "81",
+        "8/",
+        "7/",
+        "−7",
+        "8/",
+        "X",
+        "X",
+        "9−",
+        "63",
+        "9−"
+      ],
+      "total": 138,
+      "cumulative": [
+        9,
+        26,
+        36,
+        43,
+        63,
+        92,
+        111,
+        120,
+        129,
+        138
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-138-129-romano"
+        }
+      ]
+    },
+    {
+      "id": "465e9cfe-320b-4832-b55f-8eee06bd48aa",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "X",
+        "X",
+        "71",
+        "9−",
+        "8/",
+        "9−",
+        "51",
+        "9−",
+        "8−",
+        "9−"
+      ],
+      "total": 122,
+      "cumulative": [
+        27,
+        45,
+        53,
+        62,
+        81,
+        90,
+        96,
+        105,
+        113,
+        122
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-122-101-romano"
+        }
+      ]
+    },
+    {
+      "id": "a745b564-6f53-4816-924a-a05e6cb7dcaa",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "15",
+        "9/",
+        "X",
+        "72",
+        "8−",
+        "9−",
+        "X",
+        "X",
+        "X",
+        "9/9"
+      ],
+      "total": 169,
+      "cumulative": [
+        6,
+        26,
+        45,
+        54,
+        62,
+        71,
+        101,
+        130,
+        150,
+        169
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-169-131-romano"
+        }
+      ]
+    },
+    {
+      "id": "043af6e1-5e4a-40ad-8eda-03be27837f47",
+      "sessionId": "59993d39-c6f1-417e-91d0-ee5a25d3b6a9",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "X",
+        "5/",
+        "54",
+        "7−",
+        "62",
+        "9−",
+        "81",
+        "9/",
+        "X",
+        "8/8"
+      ],
+      "total": 135,
+      "cumulative": [
+        20,
+        35,
+        44,
+        51,
+        59,
+        68,
+        77,
+        97,
+        117,
+        135
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-22",
+          "gameId": "2026-11-22-135-147-romano"
+        }
+      ]
+    },
+    {
+      "id": "d4ad113e-be6b-4135-9779-39d1b9addfc0",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "18",
+        "1−",
+        "33",
+        "4−",
+        "−−",
+        "−4",
+        "X",
+        "X",
+        "X",
+        "7−"
+      ],
+      "total": 105,
+      "cumulative": [
+        9,
+        10,
+        16,
+        20,
+        20,
+        24,
+        54,
+        81,
+        98,
+        105
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-113-129-105-can"
+        }
+      ]
+    },
+    {
+      "id": "dcd33572-46b0-4656-aab5-83e7749d9304",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "8−",
+        "−9",
+        "8−",
+        "42",
+        "8−",
+        "33",
+        "62",
+        "8−",
+        "5−",
+        "35"
+      ],
+      "total": 74,
+      "cumulative": [
+        8,
+        17,
+        25,
+        31,
+        39,
+        45,
+        53,
+        61,
+        66,
+        74
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-121-132-74-can"
+        }
+      ]
+    },
+    {
+      "id": "2d1651c0-4826-4aed-aa19-21412dbd1bd9",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "5/",
+        "13",
+        "−9",
+        "7−",
+        "X",
+        "33",
+        "81",
+        "7/",
+        "51",
+        "−6"
+      ],
+      "total": 89,
+      "cumulative": [
+        11,
+        15,
+        24,
+        31,
+        47,
+        53,
+        62,
+        77,
+        83,
+        89
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-137-120-89-can"
+        }
+      ]
+    },
+    {
+      "id": "d0dbcc72-8dcc-47f8-96c2-0bc5addd1050",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "2/",
+        "72",
+        "6−",
+        "9−",
+        "8−",
+        "63",
+        "72",
+        "6/",
+        "−7",
+        "−9"
+      ],
+      "total": 93,
+      "cumulative": [
+        17,
+        26,
+        32,
+        41,
+        49,
+        58,
+        67,
+        77,
+        84,
+        93
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-112-98-93-can"
+        }
+      ]
+    },
+    {
+      "id": "131bf5be-be66-42c2-9396-402c1a740ee7",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "7−",
+        "9−",
+        "53",
+        "8/",
+        "8−",
+        "−−",
+        "72",
+        "9−",
+        "1/",
+        "81"
+      ],
+      "total": 95,
+      "cumulative": [
+        7,
+        16,
+        24,
+        42,
+        50,
+        50,
+        59,
+        68,
+        86,
+        95
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-162-117-95-can"
+        }
+      ]
+    },
+    {
+      "id": "3ebe11dc-cc92-4da0-a958-e4c4a868560e",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "7−",
+        "9−",
+        "81",
+        "72",
+        "X",
+        "6−",
+        "6/",
+        "7/",
+        "6−",
+        "9/8"
+      ],
+      "total": 113,
+      "cumulative": [
+        7,
+        16,
+        25,
+        34,
+        50,
+        56,
+        73,
+        89,
+        95,
+        113
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-113-129-105-romano"
+        }
+      ]
+    },
+    {
+      "id": "ae3bae2e-fba6-43da-acce-56f78d79cb5a",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "71",
+        "9/",
+        "1/",
+        "81",
+        "3/",
+        "X",
+        "9−",
+        "7/",
+        "33",
+        "62"
+      ],
+      "total": 121,
+      "cumulative": [
+        8,
+        19,
+        37,
+        46,
+        66,
+        85,
+        94,
+        107,
+        113,
+        121
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-121-132-74-romano"
+        }
+      ]
+    },
+    {
+      "id": "4496b8de-de06-44a2-86a5-c17085a8fba1",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "3/",
+        "9/",
+        "9/",
+        "8/",
+        "−7",
+        "8/",
+        "61",
+        "51",
+        "8−",
+        "XX7"
+      ],
+      "total": 137,
+      "cumulative": [
+        19,
+        38,
+        56,
+        66,
+        73,
+        89,
+        96,
+        102,
+        110,
+        137
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-137-120-89-romano"
+        }
+      ]
+    },
+    {
+      "id": "c71adde0-b741-4789-abc7-d1d2f525d98d",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "7/",
+        "8/",
+        "72",
+        "X",
+        "6−",
+        "7−",
+        "9−",
+        "X",
+        "6−",
+        "62"
+      ],
+      "total": 112,
+      "cumulative": [
+        18,
+        35,
+        44,
+        60,
+        66,
+        73,
+        82,
+        98,
+        104,
+        112
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-112-98-93-romano"
+        }
+      ]
+    },
+    {
+      "id": "0c7b6c4b-874f-41af-af3b-e2090a0eb9a8",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "9/",
+        "X",
+        "9−",
+        "81",
+        "9/",
+        "X",
+        "X",
+        "5−",
+        "7/",
+        "X9/"
+      ],
+      "total": 162,
+      "cumulative": [
+        20,
+        39,
+        48,
+        57,
+        77,
+        102,
+        117,
+        122,
+        142,
+        162
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-162-117-95-romano"
+        }
+      ]
+    },
+    {
+      "id": "91528bba-bfd4-4487-94d7-a5d67f2777d2",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "4−",
+        "7−",
+        "36",
+        "X",
+        "81",
+        "X",
+        "9/",
+        "X",
+        "35",
+        "9/5"
+      ],
+      "total": 129,
+      "cumulative": [
+        4,
+        11,
+        20,
+        39,
+        48,
+        68,
+        88,
+        106,
+        114,
+        129
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-113-129-105-silvan"
+        }
+      ]
+    },
+    {
+      "id": "4963fd7a-dee8-4f8f-adf4-211262ac44f7",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "6/",
+        "62",
+        "7/",
+        "71",
+        "8−",
+        "9/",
+        "9−",
+        "63",
+        "X",
+        "7/8"
+      ],
+      "total": 132,
+      "cumulative": [
+        16,
+        24,
+        41,
+        49,
+        57,
+        76,
+        85,
+        94,
+        114,
+        132
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-121-132-74-silvan"
+        }
+      ]
+    },
+    {
+      "id": "ed2c6af0-3a86-40c8-a661-a7dbb68b1d58",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "72",
+        "8/",
+        "54",
+        "8/",
+        "8−",
+        "9−",
+        "4/",
+        "9−",
+        "X",
+        "61"
+      ],
+      "total": 120,
+      "cumulative": [
+        9,
+        24,
+        33,
+        51,
+        59,
+        68,
+        87,
+        96,
+        113,
+        120
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-137-120-89-silvan"
+        }
+      ]
+    },
+    {
+      "id": "99eda1a3-57c1-43c9-acca-f2d4364deed2",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "81",
+        "7/",
+        "X",
+        "9−",
+        "1−",
+        "7−",
+        "9−",
+        "33",
+        "72",
+        "63"
+      ],
+      "total": 98,
+      "cumulative": [
+        9,
+        29,
+        48,
+        57,
+        58,
+        65,
+        74,
+        80,
+        89,
+        98
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-112-98-93-silvan"
+        }
+      ]
+    },
+    {
+      "id": "04c207b9-46e4-4f9f-8083-afec5d7147a9",
+      "sessionId": "aa6b736e-9b21-4767-bfe6-dd24675346a0",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "81",
+        "9/",
+        "54",
+        "X",
+        "6/",
+        "9−",
+        "81",
+        "−9",
+        "9/",
+        "32"
+      ],
+      "total": 117,
+      "cumulative": [
+        9,
+        24,
+        33,
+        53,
+        72,
+        81,
+        90,
+        99,
+        112,
+        117
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "bowling-2026-11-25",
+          "gameId": "2026-11-25-162-117-95-silvan"
+        }
+      ]
+    },
+    {
+      "id": "game-542facf48c0e2a628cb677e237cc66450a36ad59",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "14",
+        "9/",
+        "-7",
+        "1/",
+        "6/",
+        "8-",
+        "X",
+        "7/",
+        "9-",
+        "7/X"
+      ],
+      "total": 132,
+      "cumulative": [
+        5,
+        15,
+        22,
+        38,
+        56,
+        64,
+        84,
+        103,
+        112,
+        132
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-542facf48c0e2a628cb677e237cc66450a36ad59"
+        }
+      ]
+    },
+    {
+      "id": "game-6964495fc1159be85331d8cbca5107ea842f9715",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "-5",
+        "45",
+        "X",
+        "62",
+        "9-",
+        "-9",
+        "9-",
+        "X",
+        "72",
+        "63"
+      ],
+      "total": 104,
+      "cumulative": [
+        5,
+        14,
+        32,
+        40,
+        49,
+        58,
+        67,
+        86,
+        95,
+        104
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-6964495fc1159be85331d8cbca5107ea842f9715"
+        }
+      ]
+    },
+    {
+      "id": "game-cdf4911a3d7724d1abc5a36d36d224cca4d24dc7",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "lane-player-casper-20261127",
+      "frames": [
+        "33",
+        "9-",
+        "7/",
+        "7/",
+        "-9",
+        "-9",
+        "9/",
+        "8-",
+        "9-",
+        "9-"
+      ],
+      "total": 104,
+      "cumulative": [
+        6,
+        15,
+        32,
+        42,
+        51,
+        60,
+        78,
+        86,
+        95,
+        104
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-cdf4911a3d7724d1abc5a36d36d224cca4d24dc7"
+        }
+      ]
+    },
+    {
+      "id": "game-34e46aa0d4cb7d1a2ec97aff6b5c9149adfac051",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "-1",
+        "8-",
+        "34",
+        "-/",
+        "61",
+        "54",
+        "7-",
+        "-8",
+        "X",
+        "9-"
+      ],
+      "total": 91,
+      "cumulative": [
+        1,
+        9,
+        16,
+        32,
+        39,
+        48,
+        55,
+        63,
+        82,
+        91
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-34e46aa0d4cb7d1a2ec97aff6b5c9149adfac051"
+        }
+      ]
+    },
+    {
+      "id": "game-eaf14cd2358640f2b2fd4244374a56a411c0401f",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "6/",
+        "61",
+        "9/",
+        "3/",
+        "9-",
+        "3-",
+        "17",
+        "9-",
+        "3/",
+        "8-"
+      ],
+      "total": 110,
+      "cumulative": [
+        16,
+        23,
+        36,
+        55,
+        64,
+        67,
+        75,
+        84,
+        102,
+        110
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-eaf14cd2358640f2b2fd4244374a56a411c0401f"
+        }
+      ]
+    },
+    {
+      "id": "game-8dcbb24b9f8f56c75784e72e156f3fd5e75bd1f7",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "9-",
+        "9/",
+        "7/",
+        "X",
+        "X",
+        "X",
+        "9/",
+        "9/",
+        "7/",
+        "XX3"
+      ],
+      "total": 204,
+      "cumulative": [
+        9,
+        26,
+        46,
+        76,
+        105,
+        125,
+        144,
+        161,
+        181,
+        204
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-8dcbb24b9f8f56c75784e72e156f3fd5e75bd1f7"
+        }
+      ]
+    },
+    {
+      "id": "game-e26b11a838b51bc1d1f59314766f7ba36b40abc5",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "lane-player-casper-20261127",
+      "frames": [
+        "81",
+        "72",
+        "71",
+        "3/",
+        "72",
+        "8-",
+        "9/",
+        "9/",
+        "81",
+        "7-"
+      ],
+      "total": 113,
+      "cumulative": [
+        9,
+        18,
+        26,
+        43,
+        52,
+        60,
+        79,
+        97,
+        106,
+        113
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-e26b11a838b51bc1d1f59314766f7ba36b40abc5"
+        }
+      ]
+    },
+    {
+      "id": "game-cbf2ff686ef03cebe8a867515070af77c0a24903",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "52",
+        "72",
+        "71",
+        "71",
+        "18",
+        "53",
+        "X",
+        "72",
+        "7-",
+        "X36"
+      ],
+      "total": 103,
+      "cumulative": [
+        7,
+        16,
+        24,
+        32,
+        41,
+        49,
+        68,
+        77,
+        84,
+        103
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-cbf2ff686ef03cebe8a867515070af77c0a24903"
+        }
+      ]
+    },
+    {
+      "id": "game-36488f3afc34ad3e8765f716005cdc077bef195d",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "63",
+        "7/",
+        "9/",
+        "6/",
+        "9-",
+        "54",
+        "6-",
+        "8/",
+        "9-",
+        "9/1"
+      ],
+      "total": 126,
+      "cumulative": [
+        9,
+        28,
+        44,
+        63,
+        72,
+        81,
+        87,
+        106,
+        115,
+        126
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-36488f3afc34ad3e8765f716005cdc077bef195d"
+        }
+      ]
+    },
+    {
+      "id": "game-9a1815401ab70429f573069b91888ba676ec65e4",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "lane-player-casper-20261127",
+      "frames": [
+        "X",
+        "81",
+        "9/",
+        "8-",
+        "-3",
+        "6-",
+        "8-",
+        "9-",
+        "11",
+        "9-"
+      ],
+      "total": 91,
+      "cumulative": [
+        19,
+        28,
+        46,
+        54,
+        57,
+        63,
+        71,
+        80,
+        82,
+        91
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-9a1815401ab70429f573069b91888ba676ec65e4"
+        }
+      ]
+    },
+    {
+      "id": "game-2188d07ecfc299934c1f0ae80fb4f10506a71b64",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "71",
+        "81",
+        "7/",
+        "9/",
+        "7/",
+        "3-",
+        "X",
+        "X",
+        "43",
+        "7/5"
+      ],
+      "total": 132,
+      "cumulative": [
+        8,
+        17,
+        36,
+        53,
+        66,
+        69,
+        93,
+        110,
+        117,
+        132
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-2188d07ecfc299934c1f0ae80fb4f10506a71b64"
+        }
+      ]
+    },
+    {
+      "id": "game-06d17e8ad705cfccc9148175ac586fb062ea8e64",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "71",
+        "72",
+        "26",
+        "X",
+        "X",
+        "61",
+        "9-",
+        "71",
+        "13",
+        "81"
+      ],
+      "total": 105,
+      "cumulative": [
+        8,
+        17,
+        25,
+        51,
+        68,
+        75,
+        84,
+        92,
+        96,
+        105
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-06d17e8ad705cfccc9148175ac586fb062ea8e64"
+        }
+      ]
+    },
+    {
+      "id": "game-e02f1a31f43e13dc638871276028f7066c9c942c",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "lane-player-casper-20261127",
+      "frames": [
+        "9/",
+        "9/",
+        "6-",
+        "3-",
+        "81",
+        "9-",
+        "61",
+        "52",
+        "7/",
+        "7-"
+      ],
+      "total": 100,
+      "cumulative": [
+        19,
+        35,
+        41,
+        44,
+        53,
+        62,
+        69,
+        76,
+        93,
+        100
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-e02f1a31f43e13dc638871276028f7066c9c942c"
+        }
+      ]
+    },
+    {
+      "id": "game-ca72dac52c20153c6279eba24a3907c82195a429",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "a1e47025-092d-48ed-ace4-64205967ea74",
+      "frames": [
+        "7/",
+        "-6",
+        "1/",
+        "33",
+        "51",
+        "6/",
+        "8/",
+        "62",
+        "7/",
+        "6/4"
+      ],
+      "total": 113,
+      "cumulative": [
+        10,
+        16,
+        29,
+        35,
+        41,
+        59,
+        75,
+        83,
+        99,
+        113
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-ca72dac52c20153c6279eba24a3907c82195a429"
+        }
+      ]
+    },
+    {
+      "id": "game-faaa9a1a2f6ff740b248f8d5e1ff1a55138d6aed",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "--",
+        "X",
+        "-7",
+        "42",
+        "63",
+        "7-",
+        "8-",
+        "72",
+        "X",
+        "8/6"
+      ],
+      "total": 99,
+      "cumulative": [
+        0,
+        17,
+        24,
+        30,
+        39,
+        46,
+        54,
+        63,
+        83,
+        99
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-faaa9a1a2f6ff740b248f8d5e1ff1a55138d6aed"
+        }
+      ]
+    },
+    {
+      "id": "game-bf674ab553af395ef25b37b237ea4a45f7848d2a",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "9/",
+        "51",
+        "71",
+        "9/",
+        "8-",
+        "7-",
+        "9/",
+        "9/",
+        "8-",
+        "62"
+      ],
+      "total": 115,
+      "cumulative": [
+        15,
+        21,
+        29,
+        47,
+        55,
+        62,
+        81,
+        99,
+        107,
+        115
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-bf674ab553af395ef25b37b237ea4a45f7848d2a"
+        }
+      ]
+    },
+    {
+      "id": "game-d8e70064d623309e864f8d0b4ac88ff50de95e09",
+      "sessionId": "lane-session-2026-11-27",
+      "playerId": "lane-player-casper-20261127",
+      "frames": [
+        "72",
+        "-5",
+        "X",
+        "5/",
+        "9/",
+        "52",
+        "7-",
+        "6/",
+        "9-",
+        "54"
+      ],
+      "total": 119,
+      "cumulative": [
+        9,
+        14,
+        34,
+        53,
+        68,
+        75,
+        82,
+        101,
+        110,
+        119
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-27",
+          "gameId": "game-d8e70064d623309e864f8d0b4ac88ff50de95e09"
+        }
+      ]
+    },
+    {
+      "id": "game-070de343a254471f6adbddfb891e28441b0cb7bb",
+      "sessionId": "lane-session-2026-11-29",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "-1",
+        "15",
+        "X",
+        "9/",
+        "54",
+        "X",
+        "9/",
+        "7-",
+        "81",
+        "81"
+      ],
+      "total": 113,
+      "cumulative": [
+        1,
+        7,
+        27,
+        42,
+        51,
+        71,
+        88,
+        95,
+        104,
+        113
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-29",
+          "gameId": "game-070de343a254471f6adbddfb891e28441b0cb7bb"
+        }
+      ]
+    },
+    {
+      "id": "game-52164fbe471c62e03756db3e1568ae23a7032d57",
+      "sessionId": "lane-session-2026-11-29",
+      "playerId": "99e94cb8-57e8-4d89-9bba-b5f4fb30828b",
+      "frames": [
+        "7-",
+        "11",
+        "9/",
+        "7/",
+        "9/",
+        "33",
+        "9/",
+        "3-",
+        "-9",
+        "9/9"
+      ],
+      "total": 108,
+      "cumulative": [
+        7,
+        9,
+        26,
+        45,
+        58,
+        64,
+        77,
+        80,
+        89,
+        108
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-29",
+          "gameId": "game-52164fbe471c62e03756db3e1568ae23a7032d57"
+        }
+      ]
+    },
+    {
+      "id": "game-b48ce2561f0a21052064777799a47ab37f253bde",
+      "sessionId": "lane-session-2026-11-29",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "63",
+        "8-",
+        "8/",
+        "9/",
+        "9-",
+        "81",
+        "3/",
+        "6/",
+        "9-",
+        "8-"
+      ],
+      "total": 125,
+      "cumulative": [
+        9,
+        17,
+        36,
+        55,
+        64,
+        73,
+        89,
+        108,
+        117,
+        125
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-29",
+          "gameId": "game-b48ce2561f0a21052064777799a47ab37f253bde"
+        }
+      ]
+    },
+    {
+      "id": "game-f27c0ad9f5da0cd36abcbc9bea41f914456aa7bf",
+      "sessionId": "lane-session-2026-11-29",
+      "playerId": "99e94cb8-57e8-4d89-9bba-b5f4fb30828b",
+      "frames": [
+        "7-",
+        "35",
+        "8-",
+        "9-",
+        "6/",
+        "X",
+        "33",
+        "8/",
+        "X",
+        "72"
+      ],
+      "total": 122,
+      "cumulative": [
+        7,
+        15,
+        23,
+        32,
+        52,
+        68,
+        74,
+        94,
+        113,
+        122
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-29",
+          "gameId": "game-f27c0ad9f5da0cd36abcbc9bea41f914456aa7bf"
+        }
+      ]
+    },
+    {
+      "id": "game-623af5a96af574083c2a64810475cf434caa0501",
+      "sessionId": "lane-session-2026-11-29",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "9/",
+        "9/",
+        "53",
+        "9-",
+        "8-",
+        "25",
+        "45",
+        "6-",
+        "8-",
+        "8/9"
+      ],
+      "total": 108,
+      "cumulative": [
+        19,
+        34,
+        42,
+        51,
+        59,
+        66,
+        75,
+        81,
+        89,
+        108
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-29",
+          "gameId": "game-623af5a96af574083c2a64810475cf434caa0501"
+        }
+      ]
+    },
+    {
+      "id": "game-07ee14f3f520461b69efb959e6600bc6a492e096",
+      "sessionId": "lane-session-2026-11-29",
+      "playerId": "99e94cb8-57e8-4d89-9bba-b5f4fb30828b",
+      "frames": [
+        "9/",
+        "-9",
+        "9-",
+        "9-",
+        "5-",
+        "6-",
+        "8/",
+        "X",
+        "36",
+        "9/9"
+      ],
+      "total": 115,
+      "cumulative": [
+        10,
+        19,
+        28,
+        37,
+        42,
+        48,
+        68,
+        87,
+        96,
+        115
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-29",
+          "gameId": "game-07ee14f3f520461b69efb959e6600bc6a492e096"
+        }
+      ]
+    },
+    {
+      "id": "game-6b1dc5b930eba12defcfb4262475af7b98a91ae3",
+      "sessionId": "lane-session-2026-11-29",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "9-",
+        "5-",
+        "71",
+        "9/",
+        "9-",
+        "9/",
+        "6-",
+        "7/",
+        "9/",
+        "XX8"
+      ],
+      "total": 139,
+      "cumulative": [
+        9,
+        14,
+        22,
+        41,
+        50,
+        66,
+        72,
+        91,
+        111,
+        139
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-29",
+          "gameId": "game-6b1dc5b930eba12defcfb4262475af7b98a91ae3"
+        }
+      ]
+    },
+    {
+      "id": "game-7c1070a3834b508ca6b2dea38378fac0ccfeccf9",
+      "sessionId": "lane-session-2026-11-29",
+      "playerId": "99e94cb8-57e8-4d89-9bba-b5f4fb30828b",
+      "frames": [
+        "9-",
+        "X",
+        "9-",
+        "72",
+        "9/",
+        "63",
+        "63",
+        "8-",
+        "9-",
+        "81"
+      ],
+      "total": 106,
+      "cumulative": [
+        9,
+        28,
+        37,
+        46,
+        62,
+        71,
+        80,
+        88,
+        97,
+        106
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-11-29",
+          "gameId": "game-7c1070a3834b508ca6b2dea38378fac0ccfeccf9"
+        }
+      ]
+    },
+    {
+      "id": "game-fda6b0ff5909327fa08bae9995a049bd95f328c5",
+      "sessionId": "lane-session-2026-12-02",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "X",
+        "72",
+        "54",
+        "72",
+        "X",
+        "45",
+        "9/",
+        "7-",
+        "51",
+        "7-"
+      ],
+      "total": 111,
+      "cumulative": [
+        19,
+        28,
+        37,
+        46,
+        65,
+        74,
+        91,
+        98,
+        104,
+        111
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-12-02",
+          "gameId": "game-fda6b0ff5909327fa08bae9995a049bd95f328c5"
+        }
+      ]
+    },
+    {
+      "id": "game-bcf674db2a2118174685ed732693d401a2fe603c",
+      "sessionId": "lane-session-2026-12-02",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "X",
+        "9-",
+        "81",
+        "X",
+        "7/",
+        "8/",
+        "9/",
+        "71",
+        "72",
+        "X6/"
+      ],
+      "total": 148,
+      "cumulative": [
+        19,
+        28,
+        37,
+        57,
+        75,
+        94,
+        111,
+        119,
+        128,
+        148
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-12-02",
+          "gameId": "game-bcf674db2a2118174685ed732693d401a2fe603c"
+        }
+      ]
+    },
+    {
+      "id": "game-86b7944afe103a59eca45e2afec60e12af924096",
+      "sessionId": "lane-session-2026-12-02",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "9/",
+        "7/",
+        "71",
+        "X",
+        "8/",
+        "X",
+        "8/",
+        "9/",
+        "61",
+        "72"
+      ],
+      "total": 153,
+      "cumulative": [
+        17,
+        34,
+        42,
+        62,
+        82,
+        102,
+        121,
+        137,
+        144,
+        153
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-12-02",
+          "gameId": "game-86b7944afe103a59eca45e2afec60e12af924096"
+        }
+      ]
+    },
+    {
+      "id": "game-239f4000a50d28b348e38054ae8bf72532b03dad",
+      "sessionId": "lane-session-2026-12-02",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "-6",
+        "6/",
+        "X",
+        "8-",
+        "9-",
+        "6/",
+        "8/",
+        "8-",
+        "6-",
+        "71"
+      ],
+      "total": 119,
+      "cumulative": [
+        6,
+        26,
+        44,
+        52,
+        61,
+        79,
+        97,
+        105,
+        111,
+        119
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-12-02",
+          "gameId": "game-239f4000a50d28b348e38054ae8bf72532b03dad"
+        }
+      ]
+    },
+    {
+      "id": "game-d9cde3d20f240fbc485eb59bd81c8b8f5c6fa657",
+      "sessionId": "lane-session-2026-12-02",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "8-",
+        "9/",
+        "72",
+        "9-",
+        "53",
+        "X",
+        "7/",
+        "9-",
+        "8-",
+        "81"
+      ],
+      "total": 116,
+      "cumulative": [
+        8,
+        25,
+        34,
+        43,
+        51,
+        71,
+        90,
+        99,
+        107,
+        116
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-12-02",
+          "gameId": "game-d9cde3d20f240fbc485eb59bd81c8b8f5c6fa657"
+        }
+      ]
+    },
+    {
+      "id": "game-1374c3a7dde538956ded0d36c07476bfe77038f0",
+      "sessionId": "lane-session-2026-12-02",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "-8",
+        "8/",
+        "52",
+        "8-",
+        "43",
+        "9/",
+        "33",
+        "7/",
+        "X",
+        "6-"
+      ],
+      "total": 106,
+      "cumulative": [
+        8,
+        23,
+        30,
+        38,
+        45,
+        58,
+        64,
+        84,
+        100,
+        106
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-12-02",
+          "gameId": "game-1374c3a7dde538956ded0d36c07476bfe77038f0"
+        }
+      ]
+    },
+    {
+      "id": "game-f26d07a0e1dac322629b57218230014cc50632c4",
+      "sessionId": "lane-session-2026-12-02",
+      "playerId": "44e94e2a-d899-427c-8041-673fe36fc6b4",
+      "frames": [
+        "9-",
+        "72",
+        "9/",
+        "X",
+        "62",
+        "X",
+        "8-",
+        "9-",
+        "9-",
+        "9-"
+      ],
+      "total": 117,
+      "cumulative": [
+        9,
+        18,
+        38,
+        56,
+        64,
+        82,
+        90,
+        99,
+        108,
+        117
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-12-02",
+          "gameId": "game-f26d07a0e1dac322629b57218230014cc50632c4"
+        }
+      ]
+    },
+    {
+      "id": "game-3d8e0b64f1afff9650935a10aca3c3f2b3ff8672",
+      "sessionId": "lane-session-2026-12-02",
+      "playerId": "8dc8fe33-cf43-4743-b483-460ef0bd46c2",
+      "frames": [
+        "41",
+        "9/",
+        "-7",
+        "8/",
+        "62",
+        "72",
+        "15",
+        "9/",
+        "81",
+        "81"
+      ],
+      "total": 97,
+      "cumulative": [
+        5,
+        15,
+        22,
+        38,
+        46,
+        55,
+        61,
+        79,
+        88,
+        97
+      ],
+      "status": "complete",
+      "orderKnown": false,
+      "legacySources": [
+        {
+          "sessionId": "lane-session-2026-12-02",
+          "gameId": "game-3d8e0b64f1afff9650935a10aca3c3f2b3ff8672"
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "version": 1,
   "file": "lane-data.json",
   "datasetId": "f48149c2-eebd-4d1f-892c-2eb3c866359a",
-  "dataVersion": 2,
-  "bytes": 76374,
-  "sha256": "4b31694930e0221f9a54c684260dca0e2b94237257a58f86c24b55ec1e0c0286"
+  "dataVersion": 3,
+  "bytes": 86873,
+  "sha256": "9cccafef0730b610abd290a4cd8c79c5ffd63115b63b03bc06f81c58618cae57"
 }
